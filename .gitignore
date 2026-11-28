@@ -1,0 +1,6 @@
+# Only the README and the images it shows are published.
+# Build scripts, their inputs, and notes stay local.
+__pycache__/
+scripts/
+assets/source/
+assets/README.md
