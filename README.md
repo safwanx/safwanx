@@ -23,7 +23,7 @@ I work as an ML engineer, and mentored student research at KAUST Academy in 2026
 
 **Anonymized but Not Anonymous: Multi-Cue Identity Leakage in Privacy-Preserving Action Recognition**<br>
 **Safwan Nabeel**, Farah AlShiha, Muzammil Behzad<br>
-*ACCV 2026* · [Code & paper](https://github.com/safwanx/anonymized-not-anonymous)<br>
+*ACCV 2026* · [Paper](https://openaccess.thecvf.com/content/ACCV2026/papers/Nabeel_Anonymized_but_Not_Anonymous_Multi-Cue_Identity_Leakage_in_Privacy-Preserving_Action_ACCV_2026_paper.pdf) · [Code](https://github.com/safwanx/anonymized-not-anonymous)<br>
 Hiding a face is not the same as hiding a person. Blurring faces cut face recognition from 83.1% to 3.4%, while person re-identification barely moved, from 85.3% to 84.7%.
 
 <br clear="right">
@@ -43,6 +43,12 @@ Sign language recognition from body, hand, and facial movement. The model learns
 **Safwan Nabeel**, Sadam Al-Azani, Muhammad Shahid Jabbar<br>
 *Under review at IJCV*<br>
 Estimating a crowd counter's error risk without retraining it. Keeping the 80% of images ranked most reliable reduced mean absolute error by 19–68% across seven settings, though calibration did not hold up after dataset shift. In this stadium of 8,994 people, one counter predicted 134 and still rated itself low risk.
+
+<br clear="right">
+
+**Site-Level Leakage in Pathology Foundation-Model Features**<br>
+*Under blind review*<br>
+Ongoing work examining whether standard multi-center harmonization removes hospital-identifying signals from pathology foundation-model representations, and how to reduce that leakage without relying on site labels. Details and paper will be available once published.
 
 <br clear="right">
 
@@ -72,7 +78,7 @@ Estimating a crowd counter's error risk without retraining it. Keeping the 80% o
 - Best Poster, Undergraduate AI Projects Showcase, KFUPM, 2024
 - 1st place, Cybersecurity category, Future Technologies, MCIT, 2024
 - Global Top 10 and People's Choice, Kaspersky Secure IT Cup, 2023
-- 2nd of 65 in Computer Information Systems, IAU, Second Honors
+- Ranked 2nd of 65 in Computer Information Systems, IAU
 
 <sub>Python, PyTorch, OpenCV, scikit-learn, FastAPI, Linux, LaTeX. Off the clock: F1, frisbee, photography, hiking, board games.</sub>
 
