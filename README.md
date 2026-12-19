@@ -47,7 +47,7 @@ Estimating a crowd counter's error risk without retraining it. Keeping the 80% o
 <br clear="right">
 
 **Site-Level Leakage in Pathology Foundation-Model Features**<br>
-*Under blind review*<br>
+*Under review*<br>
 Ongoing work examining whether standard multi-center harmonization removes hospital-identifying signals from pathology foundation-model representations, and how to reduce that leakage without relying on site labels. Details and paper will be available once published.
 
 <br clear="right">
