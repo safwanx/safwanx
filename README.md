@@ -3,11 +3,11 @@
   <img src="assets/art/header-light.png" width="100%" alt="Contour lines traced from CrowdSense's predicted crowd density, summed over a short clip of people crossing a plaza.">
 </picture>
 
-I work on visual and multimodal machine learning, with a growing focus on robustness, privacy, and reliability under distribution shift. I came to this through computer vision, after watching a model I had trained fail on people who were missing from its training data. Since then my research has looked at how models behave outside clean benchmark settings: multimodal learning and fusion, reliability under dataset shift, and what information survives anonymization.
+I work on visual and multimodal machine learning, with a growing focus on AI safety, privacy, and reliability under distribution shift. I came to this through computer vision, after watching a model I had trained fail on people who were missing from its training data. Since then my research has looked at how models behave outside clean benchmark settings: multimodal learning and fusion, reliability under dataset shift, and what information survives anonymization.
 
 I work as an ML engineer, and mentored student research at KAUST Academy in 2026.
 
-[Website](https://safwanx.github.io) · [Google Scholar](https://scholar.google.com/citations?user=Bl3jULcAAAAJ&hl=en) · [CV](https://safwanx.github.io/assets/Safwan_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/safwan-nabeel-a499581b9/) · [Email](mailto:safwanxnabeel@outlook.com)
+[Website](https://safwanx.github.io) · [Google Scholar](https://scholar.google.com/citations?user=Bl3jULcAAAAJ&hl=en) · [CV](https://safwanx.github.io/assets/Safwan_CV.pdf?v=20261220) · [LinkedIn](https://www.linkedin.com/in/safwan-nabeel-a499581b9/) · [Email](mailto:safwanxnabeel@outlook.com)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/art/rule-1-dark.png">
@@ -23,7 +23,7 @@ I work as an ML engineer, and mentored student research at KAUST Academy in 2026
 
 **Anonymized but Not Anonymous: Multi-Cue Identity Leakage in Privacy-Preserving Action Recognition**<br>
 **Safwan Nabeel**, Farah AlShiha, Muzammil Behzad<br>
-*ACCV 2026* · [Paper](https://openaccess.thecvf.com/content/ACCV2026/papers/Nabeel_Anonymized_but_Not_Anonymous_Multi-Cue_Identity_Leakage_in_Privacy-Preserving_Action_ACCV_2026_paper.pdf) · [Code](https://github.com/safwanx/anonymized-not-anonymous)<br>
+*ACCV 2026* · [Paper](https://openaccess.thecvf.com/content/ACCV2026/papers/Nabeel_Anonymized_but_Not_Anonymous_Multi-Cue_Identity_Leakage_in_Privacy-Preserving_Action_ACCV_2026_paper.pdf) · [Code](https://github.com/safwanx/anonymized-not-anonymous) · [Project](https://brain-lab-ai.github.io/Anonymized-But-Not-Anonymous/)<br>
 Hiding a face is not the same as hiding a person. Blurring faces cut face recognition from 83.1% to 3.4%, while person re-identification barely moved, from 85.3% to 84.7%.
 
 <br clear="right">
